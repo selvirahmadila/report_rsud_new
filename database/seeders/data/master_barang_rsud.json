@@ -1,0 +1,3060 @@
+{
+  "categories": [
+    {
+      "name": "Alat Medis & Diagnostik",
+      "expected_item_count": 49
+    },
+    {
+      "name": "Instrumen Medis",
+      "expected_item_count": 13
+    },
+    {
+      "name": "Bahan Medis Habis Pakai",
+      "expected_item_count": 33
+    },
+    {
+      "name": "Obat & Farmasi",
+      "expected_item_count": 12
+    },
+    {
+      "name": "Laboratorium",
+      "expected_item_count": 20
+    },
+    {
+      "name": "Radiologi",
+      "expected_item_count": 10
+    },
+    {
+      "name": "Bedah & Kamar Operasi",
+      "expected_item_count": 10
+    },
+    {
+      "name": "IGD & Gawat Darurat",
+      "expected_item_count": 10
+    },
+    {
+      "name": "Keperawatan",
+      "expected_item_count": 10
+    },
+    {
+      "name": "Rehabilitasi Medik",
+      "expected_item_count": 9
+    },
+    {
+      "name": "Sterilisasi & CSSD",
+      "expected_item_count": 7
+    },
+    {
+      "name": "IT & Elektronik",
+      "expected_item_count": 19
+    },
+    {
+      "name": "Perkantoran",
+      "expected_item_count": 11
+    },
+    {
+      "name": "Laundry",
+      "expected_item_count": 6
+    },
+    {
+      "name": "Dapur & Gizi",
+      "expected_item_count": 11
+    },
+    {
+      "name": "Housekeeping & Kebersihan",
+      "expected_item_count": 9
+    },
+    {
+      "name": "Utilitas & Teknik",
+      "expected_item_count": 16
+    },
+    {
+      "name": "K3 & Keselamatan",
+      "expected_item_count": 10
+    },
+    {
+      "name": "Fasilitas Umum",
+      "expected_item_count": 16
+    },
+    {
+      "name": "Ambulans & Transportasi",
+      "expected_item_count": 9
+    },
+    {
+      "name": "Dokumentasi & Arsip",
+      "expected_item_count": 7
+    }
+  ],
+  "items": [
+    {
+      "source_no": 1,
+      "code": "RSUD-MASTER-001",
+      "name": "Stetoskop",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 2,
+      "code": "RSUD-MASTER-002",
+      "name": "Tensimeter",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 3,
+      "code": "RSUD-MASTER-003",
+      "name": "Termometer",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 4,
+      "code": "RSUD-MASTER-004",
+      "name": "Pulse oximeter",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 5,
+      "code": "RSUD-MASTER-005",
+      "name": "Glucometer",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 6,
+      "code": "RSUD-MASTER-006",
+      "name": "Nebulizer",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 7,
+      "code": "RSUD-MASTER-007",
+      "name": "Otoskop",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 8,
+      "code": "RSUD-MASTER-008",
+      "name": "Oftalmoskop",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 9,
+      "code": "RSUD-MASTER-009",
+      "name": "ECG/EKG",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 10,
+      "code": "RSUD-MASTER-010",
+      "name": "Defibrillator",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 11,
+      "code": "RSUD-MASTER-011",
+      "name": "Patient monitor",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 12,
+      "code": "RSUD-MASTER-012",
+      "name": "Ventilator",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 13,
+      "code": "RSUD-MASTER-013",
+      "name": "Suction pump",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 14,
+      "code": "RSUD-MASTER-014",
+      "name": "Infusion pump",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 15,
+      "code": "RSUD-MASTER-015",
+      "name": "Syringe pump",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 16,
+      "code": "RSUD-MASTER-016",
+      "name": "USG",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 17,
+      "code": "RSUD-MASTER-017",
+      "name": "Mesin X-Ray",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 18,
+      "code": "RSUD-MASTER-018",
+      "name": "CT Scan",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 19,
+      "code": "RSUD-MASTER-019",
+      "name": "MRI",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 20,
+      "code": "RSUD-MASTER-020",
+      "name": "Autoclave",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 21,
+      "code": "RSUD-MASTER-021",
+      "name": "Dental unit",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 22,
+      "code": "RSUD-MASTER-022",
+      "name": "Lampu operasi",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 23,
+      "code": "RSUD-MASTER-023",
+      "name": "Meja operasi",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 24,
+      "code": "RSUD-MASTER-024",
+      "name": "Tempat tidur pasien",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 25,
+      "code": "RSUD-MASTER-025",
+      "name": "Kursi roda",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 26,
+      "code": "RSUD-MASTER-026",
+      "name": "Tandu pasien",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 27,
+      "code": "RSUD-MASTER-027",
+      "name": "Bedside cabinet",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 28,
+      "code": "RSUD-MASTER-028",
+      "name": "Commode chair",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 29,
+      "code": "RSUD-MASTER-029",
+      "name": "Crutch/tongkat bantu",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 30,
+      "code": "RSUD-MASTER-030",
+      "name": "Walker",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 31,
+      "code": "RSUD-MASTER-031",
+      "name": "Spinal board",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 32,
+      "code": "RSUD-MASTER-032",
+      "name": "Infusion stand",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 33,
+      "code": "RSUD-MASTER-033",
+      "name": "Medical trolley",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 34,
+      "code": "RSUD-MASTER-034",
+      "name": "Instrument trolley",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 35,
+      "code": "RSUD-MASTER-035",
+      "name": "Oxygen concentrator",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 36,
+      "code": "RSUD-MASTER-036",
+      "name": "Tabung oksigen",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 37,
+      "code": "RSUD-MASTER-037",
+      "name": "Regulator oksigen",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 38,
+      "code": "RSUD-MASTER-038",
+      "name": "Flowmeter oksigen",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 39,
+      "code": "RSUD-MASTER-039",
+      "name": "CPAP/BiPAP",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 40,
+      "code": "RSUD-MASTER-040",
+      "name": "Ambu bag",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 41,
+      "code": "RSUD-MASTER-041",
+      "name": "Laryngoscope",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 42,
+      "code": "RSUD-MASTER-042",
+      "name": "Doppler fetal",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 43,
+      "code": "RSUD-MASTER-043",
+      "name": "Spirometer",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 44,
+      "code": "RSUD-MASTER-044",
+      "name": "Electrosurgical unit",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 45,
+      "code": "RSUD-MASTER-045",
+      "name": "C-Arm",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 46,
+      "code": "RSUD-MASTER-046",
+      "name": "Patient warmer",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 47,
+      "code": "RSUD-MASTER-047",
+      "name": "Infant incubator",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 48,
+      "code": "RSUD-MASTER-048",
+      "name": "Infant warmer",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 49,
+      "code": "RSUD-MASTER-049",
+      "name": "Phototherapy unit",
+      "category": "Alat Medis & Diagnostik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 50,
+      "code": "RSUD-MASTER-050",
+      "name": "Pinset anatomis",
+      "category": "Instrumen Medis",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 51,
+      "code": "RSUD-MASTER-051",
+      "name": "Pinset chirurgis",
+      "category": "Instrumen Medis",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 52,
+      "code": "RSUD-MASTER-052",
+      "name": "Gunting operasi",
+      "category": "Instrumen Medis",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 53,
+      "code": "RSUD-MASTER-053",
+      "name": "Klem arteri",
+      "category": "Instrumen Medis",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 54,
+      "code": "RSUD-MASTER-054",
+      "name": "Klem Kocher",
+      "category": "Instrumen Medis",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 55,
+      "code": "RSUD-MASTER-055",
+      "name": "Needle holder",
+      "category": "Instrumen Medis",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 56,
+      "code": "RSUD-MASTER-056",
+      "name": "Scalpel handle",
+      "category": "Instrumen Medis",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 57,
+      "code": "RSUD-MASTER-057",
+      "name": "Retractor",
+      "category": "Instrumen Medis",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 58,
+      "code": "RSUD-MASTER-058",
+      "name": "Speculum",
+      "category": "Instrumen Medis",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 59,
+      "code": "RSUD-MASTER-059",
+      "name": "Nierbekken",
+      "category": "Instrumen Medis",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 60,
+      "code": "RSUD-MASTER-060",
+      "name": "Baskom medis",
+      "category": "Instrumen Medis",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 61,
+      "code": "RSUD-MASTER-061",
+      "name": "Mangkuk instrumen",
+      "category": "Instrumen Medis",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 62,
+      "code": "RSUD-MASTER-062",
+      "name": "Klem tali pusat",
+      "category": "Instrumen Medis",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 63,
+      "code": "RSUD-MASTER-063",
+      "name": "Spuit 1 mL",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 64,
+      "code": "RSUD-MASTER-064",
+      "name": "Spuit 3 mL",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 65,
+      "code": "RSUD-MASTER-065",
+      "name": "Spuit 5 mL",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 66,
+      "code": "RSUD-MASTER-066",
+      "name": "Spuit 10 mL",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 67,
+      "code": "RSUD-MASTER-067",
+      "name": "Spuit 20 mL",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 68,
+      "code": "RSUD-MASTER-068",
+      "name": "Jarum suntik",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 69,
+      "code": "RSUD-MASTER-069",
+      "name": "Infusion set",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 70,
+      "code": "RSUD-MASTER-070",
+      "name": "Blood transfusion set",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 71,
+      "code": "RSUD-MASTER-071",
+      "name": "IV catheter",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 72,
+      "code": "RSUD-MASTER-072",
+      "name": "Three-way stopcock",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 73,
+      "code": "RSUD-MASTER-073",
+      "name": "Urine bag",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 74,
+      "code": "RSUD-MASTER-074",
+      "name": "NGT",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 75,
+      "code": "RSUD-MASTER-075",
+      "name": "Oropharyngeal airway",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 76,
+      "code": "RSUD-MASTER-076",
+      "name": "Endotracheal tube",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 77,
+      "code": "RSUD-MASTER-077",
+      "name": "Oxygen nasal cannula",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 78,
+      "code": "RSUD-MASTER-078",
+      "name": "Oxygen mask",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 79,
+      "code": "RSUD-MASTER-079",
+      "name": "Masker medis",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 80,
+      "code": "RSUD-MASTER-080",
+      "name": "Masker N95",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 81,
+      "code": "RSUD-MASTER-081",
+      "name": "Sarung tangan medis",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 82,
+      "code": "RSUD-MASTER-082",
+      "name": "Surgical gloves",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 83,
+      "code": "RSUD-MASTER-083",
+      "name": "Surgical gown",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 84,
+      "code": "RSUD-MASTER-084",
+      "name": "Kasa steril",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 85,
+      "code": "RSUD-MASTER-085",
+      "name": "Kasa non-steril",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 86,
+      "code": "RSUD-MASTER-086",
+      "name": "Perban elastis",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 87,
+      "code": "RSUD-MASTER-087",
+      "name": "Plester medis",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 88,
+      "code": "RSUD-MASTER-088",
+      "name": "Underpad",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 89,
+      "code": "RSUD-MASTER-089",
+      "name": "Cotton bud medis",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 90,
+      "code": "RSUD-MASTER-090",
+      "name": "Kapas medis",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 91,
+      "code": "RSUD-MASTER-091",
+      "name": "Alcohol swab",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 92,
+      "code": "RSUD-MASTER-092",
+      "name": "Lancet",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 93,
+      "code": "RSUD-MASTER-093",
+      "name": "Test strip glukosa",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 94,
+      "code": "RSUD-MASTER-094",
+      "name": "Benang jahit operasi",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 95,
+      "code": "RSUD-MASTER-095",
+      "name": "Set perawatan luka",
+      "category": "Bahan Medis Habis Pakai",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 96,
+      "code": "RSUD-MASTER-096",
+      "name": "Obat tablet/kapsul",
+      "category": "Obat & Farmasi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 97,
+      "code": "RSUD-MASTER-097",
+      "name": "Obat sirup",
+      "category": "Obat & Farmasi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 98,
+      "code": "RSUD-MASTER-098",
+      "name": "Obat injeksi",
+      "category": "Obat & Farmasi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 99,
+      "code": "RSUD-MASTER-099",
+      "name": "Cairan infus",
+      "category": "Obat & Farmasi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 100,
+      "code": "RSUD-MASTER-100",
+      "name": "Salep/krim",
+      "category": "Obat & Farmasi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 101,
+      "code": "RSUD-MASTER-101",
+      "name": "Obat tetes mata",
+      "category": "Obat & Farmasi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 102,
+      "code": "RSUD-MASTER-102",
+      "name": "Obat tetes telinga",
+      "category": "Obat & Farmasi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 103,
+      "code": "RSUD-MASTER-103",
+      "name": "Obat inhalasi",
+      "category": "Obat & Farmasi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 104,
+      "code": "RSUD-MASTER-104",
+      "name": "Vaksin",
+      "category": "Obat & Farmasi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 105,
+      "code": "RSUD-MASTER-105",
+      "name": "Antiseptik",
+      "category": "Obat & Farmasi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 106,
+      "code": "RSUD-MASTER-106",
+      "name": "Disinfektan medis",
+      "category": "Obat & Farmasi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 107,
+      "code": "RSUD-MASTER-107",
+      "name": "Oksigen medis",
+      "category": "Obat & Farmasi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 108,
+      "code": "RSUD-MASTER-108",
+      "name": "Mikroskop",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 109,
+      "code": "RSUD-MASTER-109",
+      "name": "Centrifuge",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 110,
+      "code": "RSUD-MASTER-110",
+      "name": "Hematology analyzer",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 111,
+      "code": "RSUD-MASTER-111",
+      "name": "Chemistry analyzer",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 112,
+      "code": "RSUD-MASTER-112",
+      "name": "Urine analyzer",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 113,
+      "code": "RSUD-MASTER-113",
+      "name": "Blood gas analyzer",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 114,
+      "code": "RSUD-MASTER-114",
+      "name": "PCR machine",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 115,
+      "code": "RSUD-MASTER-115",
+      "name": "Incubator laboratorium",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 116,
+      "code": "RSUD-MASTER-116",
+      "name": "Water bath",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 117,
+      "code": "RSUD-MASTER-117",
+      "name": "Pipet mikroliter",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 118,
+      "code": "RSUD-MASTER-118",
+      "name": "Pipet otomatis",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 119,
+      "code": "RSUD-MASTER-119",
+      "name": "Tabung reaksi",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 120,
+      "code": "RSUD-MASTER-120",
+      "name": "Rak tabung",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 121,
+      "code": "RSUD-MASTER-121",
+      "name": "Petri dish",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 122,
+      "code": "RSUD-MASTER-122",
+      "name": "Slide kaca",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 123,
+      "code": "RSUD-MASTER-123",
+      "name": "Cover glass",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 124,
+      "code": "RSUD-MASTER-124",
+      "name": "Reagen laboratorium",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 125,
+      "code": "RSUD-MASTER-125",
+      "name": "Timbangan analitik",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 126,
+      "code": "RSUD-MASTER-126",
+      "name": "Kulkas laboratorium",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 127,
+      "code": "RSUD-MASTER-127",
+      "name": "Freezer laboratorium",
+      "category": "Laboratorium",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 128,
+      "code": "RSUD-MASTER-128",
+      "name": "X-Ray unit",
+      "category": "Radiologi",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 129,
+      "code": "RSUD-MASTER-129",
+      "name": "Mobile X-Ray",
+      "category": "Radiologi",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 130,
+      "code": "RSUD-MASTER-130",
+      "name": "CT Scan",
+      "category": "Radiologi",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 131,
+      "code": "RSUD-MASTER-131",
+      "name": "MRI",
+      "category": "Radiologi",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 132,
+      "code": "RSUD-MASTER-132",
+      "name": "USG",
+      "category": "Radiologi",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 133,
+      "code": "RSUD-MASTER-133",
+      "name": "C-Arm",
+      "category": "Radiologi",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 134,
+      "code": "RSUD-MASTER-134",
+      "name": "Radiography workstation",
+      "category": "Radiologi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 135,
+      "code": "RSUD-MASTER-135",
+      "name": "Lead apron",
+      "category": "Radiologi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 136,
+      "code": "RSUD-MASTER-136",
+      "name": "Thyroid shield",
+      "category": "Radiologi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 137,
+      "code": "RSUD-MASTER-137",
+      "name": "X-Ray film/viewer",
+      "category": "Radiologi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 138,
+      "code": "RSUD-MASTER-138",
+      "name": "Meja operasi",
+      "category": "Bedah & Kamar Operasi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 139,
+      "code": "RSUD-MASTER-139",
+      "name": "Lampu operasi",
+      "category": "Bedah & Kamar Operasi",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 140,
+      "code": "RSUD-MASTER-140",
+      "name": "Electrosurgical unit",
+      "category": "Bedah & Kamar Operasi",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 141,
+      "code": "RSUD-MASTER-141",
+      "name": "Surgical suction",
+      "category": "Bedah & Kamar Operasi",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 142,
+      "code": "RSUD-MASTER-142",
+      "name": "Anesthesia machine",
+      "category": "Bedah & Kamar Operasi",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 143,
+      "code": "RSUD-MASTER-143",
+      "name": "Patient monitor",
+      "category": "Bedah & Kamar Operasi",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 144,
+      "code": "RSUD-MASTER-144",
+      "name": "Operating microscope",
+      "category": "Bedah & Kamar Operasi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 145,
+      "code": "RSUD-MASTER-145",
+      "name": "Surgical instrument set",
+      "category": "Bedah & Kamar Operasi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 146,
+      "code": "RSUD-MASTER-146",
+      "name": "Mayo stand",
+      "category": "Bedah & Kamar Operasi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 147,
+      "code": "RSUD-MASTER-147",
+      "name": "Back table",
+      "category": "Bedah & Kamar Operasi",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 148,
+      "code": "RSUD-MASTER-148",
+      "name": "Emergency trolley",
+      "category": "IGD & Gawat Darurat",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 149,
+      "code": "RSUD-MASTER-149",
+      "name": "Defibrillator",
+      "category": "IGD & Gawat Darurat",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 150,
+      "code": "RSUD-MASTER-150",
+      "name": "Patient monitor",
+      "category": "IGD & Gawat Darurat",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 151,
+      "code": "RSUD-MASTER-151",
+      "name": "Ventilator",
+      "category": "IGD & Gawat Darurat",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 152,
+      "code": "RSUD-MASTER-152",
+      "name": "Suction unit",
+      "category": "IGD & Gawat Darurat",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 153,
+      "code": "RSUD-MASTER-153",
+      "name": "Oxygen cylinder",
+      "category": "IGD & Gawat Darurat",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 154,
+      "code": "RSUD-MASTER-154",
+      "name": "Ambulans",
+      "category": "IGD & Gawat Darurat",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 155,
+      "code": "RSUD-MASTER-155",
+      "name": "Spinal board",
+      "category": "IGD & Gawat Darurat",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 156,
+      "code": "RSUD-MASTER-156",
+      "name": "Cervical collar",
+      "category": "IGD & Gawat Darurat",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 157,
+      "code": "RSUD-MASTER-157",
+      "name": "Emergency stretcher",
+      "category": "IGD & Gawat Darurat",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 158,
+      "code": "RSUD-MASTER-158",
+      "name": "Nurse call",
+      "category": "Keperawatan",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 159,
+      "code": "RSUD-MASTER-159",
+      "name": "Bedside table",
+      "category": "Keperawatan",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 160,
+      "code": "RSUD-MASTER-160",
+      "name": "Patient bed",
+      "category": "Keperawatan",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 161,
+      "code": "RSUD-MASTER-161",
+      "name": "Infusion stand",
+      "category": "Keperawatan",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 162,
+      "code": "RSUD-MASTER-162",
+      "name": "Nursing trolley",
+      "category": "Keperawatan",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 163,
+      "code": "RSUD-MASTER-163",
+      "name": "Dressing trolley",
+      "category": "Keperawatan",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 164,
+      "code": "RSUD-MASTER-164",
+      "name": "Wheelchair",
+      "category": "Keperawatan",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 165,
+      "code": "RSUD-MASTER-165",
+      "name": "Patient transfer trolley",
+      "category": "Keperawatan",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 166,
+      "code": "RSUD-MASTER-166",
+      "name": "Blood pressure monitor",
+      "category": "Keperawatan",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 167,
+      "code": "RSUD-MASTER-167",
+      "name": "Thermometer",
+      "category": "Keperawatan",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 168,
+      "code": "RSUD-MASTER-168",
+      "name": "Treadmill terapi",
+      "category": "Rehabilitasi Medik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 169,
+      "code": "RSUD-MASTER-169",
+      "name": "Exercise bike",
+      "category": "Rehabilitasi Medik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 170,
+      "code": "RSUD-MASTER-170",
+      "name": "Parallel bar",
+      "category": "Rehabilitasi Medik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 171,
+      "code": "RSUD-MASTER-171",
+      "name": "Therapeutic ultrasound",
+      "category": "Rehabilitasi Medik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 172,
+      "code": "RSUD-MASTER-172",
+      "name": "TENS",
+      "category": "Rehabilitasi Medik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 173,
+      "code": "RSUD-MASTER-173",
+      "name": "Infrared therapy",
+      "category": "Rehabilitasi Medik",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 174,
+      "code": "RSUD-MASTER-174",
+      "name": "Shoulder wheel",
+      "category": "Rehabilitasi Medik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 175,
+      "code": "RSUD-MASTER-175",
+      "name": "Treatment table",
+      "category": "Rehabilitasi Medik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 176,
+      "code": "RSUD-MASTER-176",
+      "name": "Walking aid",
+      "category": "Rehabilitasi Medik",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 177,
+      "code": "RSUD-MASTER-177",
+      "name": "Autoclave",
+      "category": "Sterilisasi & CSSD",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 178,
+      "code": "RSUD-MASTER-178",
+      "name": "Washer disinfector",
+      "category": "Sterilisasi & CSSD",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 179,
+      "code": "RSUD-MASTER-179",
+      "name": "Ultrasonic cleaner",
+      "category": "Sterilisasi & CSSD",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 180,
+      "code": "RSUD-MASTER-180",
+      "name": "Sterilizer",
+      "category": "Sterilisasi & CSSD",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 181,
+      "code": "RSUD-MASTER-181",
+      "name": "Sterilization container",
+      "category": "Sterilisasi & CSSD",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 182,
+      "code": "RSUD-MASTER-182",
+      "name": "Instrument tray",
+      "category": "Sterilisasi & CSSD",
+      "subcategory": "Medis / Non Elektronik",
+      "main_category": "Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 183,
+      "code": "RSUD-MASTER-183",
+      "name": "Sealing machine",
+      "category": "Sterilisasi & CSSD",
+      "subcategory": "Medis / Elektronik / Non Komputasi",
+      "main_category": "Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 184,
+      "code": "RSUD-MASTER-184",
+      "name": "Komputer desktop",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 185,
+      "code": "RSUD-MASTER-185",
+      "name": "Laptop",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 186,
+      "code": "RSUD-MASTER-186",
+      "name": "Monitor komputer",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 187,
+      "code": "RSUD-MASTER-187",
+      "name": "Keyboard",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 188,
+      "code": "RSUD-MASTER-188",
+      "name": "Mouse",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 189,
+      "code": "RSUD-MASTER-189",
+      "name": "Printer",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 190,
+      "code": "RSUD-MASTER-190",
+      "name": "Scanner",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 191,
+      "code": "RSUD-MASTER-191",
+      "name": "UPS",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 192,
+      "code": "RSUD-MASTER-192",
+      "name": "Server",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 193,
+      "code": "RSUD-MASTER-193",
+      "name": "Switch jaringan",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 194,
+      "code": "RSUD-MASTER-194",
+      "name": "Router",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 195,
+      "code": "RSUD-MASTER-195",
+      "name": "Access point",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 196,
+      "code": "RSUD-MASTER-196",
+      "name": "CCTV camera",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 197,
+      "code": "RSUD-MASTER-197",
+      "name": "NVR/DVR",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 198,
+      "code": "RSUD-MASTER-198",
+      "name": "Telepon IP/telepon kantor",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 199,
+      "code": "RSUD-MASTER-199",
+      "name": "Proyektor",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 200,
+      "code": "RSUD-MASTER-200",
+      "name": "Layar proyektor",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 201,
+      "code": "RSUD-MASTER-201",
+      "name": "Mesin absensi",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 202,
+      "code": "RSUD-MASTER-202",
+      "name": "PABX",
+      "category": "IT & Elektronik",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 203,
+      "code": "RSUD-MASTER-203",
+      "name": "Meja kerja",
+      "category": "Perkantoran",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 204,
+      "code": "RSUD-MASTER-204",
+      "name": "Kursi kerja",
+      "category": "Perkantoran",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 205,
+      "code": "RSUD-MASTER-205",
+      "name": "Lemari arsip",
+      "category": "Perkantoran",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 206,
+      "code": "RSUD-MASTER-206",
+      "name": "Rak dokumen",
+      "category": "Perkantoran",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 207,
+      "code": "RSUD-MASTER-207",
+      "name": "Filing cabinet",
+      "category": "Perkantoran",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 208,
+      "code": "RSUD-MASTER-208",
+      "name": "Brankas",
+      "category": "Perkantoran",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 209,
+      "code": "RSUD-MASTER-209",
+      "name": "Whiteboard",
+      "category": "Perkantoran",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 210,
+      "code": "RSUD-MASTER-210",
+      "name": "Papan informasi",
+      "category": "Perkantoran",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 211,
+      "code": "RSUD-MASTER-211",
+      "name": "Tempat sampah",
+      "category": "Perkantoran",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 212,
+      "code": "RSUD-MASTER-212",
+      "name": "Mesin penghancur kertas",
+      "category": "Perkantoran",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 213,
+      "code": "RSUD-MASTER-213",
+      "name": "Mesin fotokopi",
+      "category": "Perkantoran",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 214,
+      "code": "RSUD-MASTER-214",
+      "name": "Mesin cuci",
+      "category": "Laundry",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 215,
+      "code": "RSUD-MASTER-215",
+      "name": "Mesin pengering",
+      "category": "Laundry",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 216,
+      "code": "RSUD-MASTER-216",
+      "name": "Mesin setrika",
+      "category": "Laundry",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 217,
+      "code": "RSUD-MASTER-217",
+      "name": "Setrika uap",
+      "category": "Laundry",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 218,
+      "code": "RSUD-MASTER-218",
+      "name": "Meja setrika",
+      "category": "Laundry",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 219,
+      "code": "RSUD-MASTER-219",
+      "name": "Troli linen",
+      "category": "Laundry",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 220,
+      "code": "RSUD-MASTER-220",
+      "name": "Kompor",
+      "category": "Dapur & Gizi",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 221,
+      "code": "RSUD-MASTER-221",
+      "name": "Oven",
+      "category": "Dapur & Gizi",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 222,
+      "code": "RSUD-MASTER-222",
+      "name": "Rice cooker",
+      "category": "Dapur & Gizi",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 223,
+      "code": "RSUD-MASTER-223",
+      "name": "Kulkas",
+      "category": "Dapur & Gizi",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 224,
+      "code": "RSUD-MASTER-224",
+      "name": "Freezer",
+      "category": "Dapur & Gizi",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 225,
+      "code": "RSUD-MASTER-225",
+      "name": "Blender",
+      "category": "Dapur & Gizi",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 226,
+      "code": "RSUD-MASTER-226",
+      "name": "Food processor",
+      "category": "Dapur & Gizi",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 227,
+      "code": "RSUD-MASTER-227",
+      "name": "Meja stainless",
+      "category": "Dapur & Gizi",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 228,
+      "code": "RSUD-MASTER-228",
+      "name": "Troli makanan",
+      "category": "Dapur & Gizi",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 229,
+      "code": "RSUD-MASTER-229",
+      "name": "Rak makanan",
+      "category": "Dapur & Gizi",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 230,
+      "code": "RSUD-MASTER-230",
+      "name": "Peralatan makan",
+      "category": "Dapur & Gizi",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 231,
+      "code": "RSUD-MASTER-231",
+      "name": "Vacuum cleaner",
+      "category": "Housekeeping & Kebersihan",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 232,
+      "code": "RSUD-MASTER-232",
+      "name": "Floor polisher",
+      "category": "Housekeeping & Kebersihan",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 233,
+      "code": "RSUD-MASTER-233",
+      "name": "Mop",
+      "category": "Housekeeping & Kebersihan",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 234,
+      "code": "RSUD-MASTER-234",
+      "name": "Bucket",
+      "category": "Housekeeping & Kebersihan",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 235,
+      "code": "RSUD-MASTER-235",
+      "name": "Cleaning trolley",
+      "category": "Housekeeping & Kebersihan",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 236,
+      "code": "RSUD-MASTER-236",
+      "name": "Mesin pressure washer",
+      "category": "Housekeeping & Kebersihan",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 237,
+      "code": "RSUD-MASTER-237",
+      "name": "Dispenser",
+      "category": "Housekeeping & Kebersihan",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 238,
+      "code": "RSUD-MASTER-238",
+      "name": "Tempat sampah medis",
+      "category": "Housekeeping & Kebersihan",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 239,
+      "code": "RSUD-MASTER-239",
+      "name": "Tempat sampah nonmedis",
+      "category": "Housekeeping & Kebersihan",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 240,
+      "code": "RSUD-MASTER-240",
+      "name": "Genset",
+      "category": "Utilitas & Teknik",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 241,
+      "code": "RSUD-MASTER-241",
+      "name": "Panel listrik",
+      "category": "Utilitas & Teknik",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 242,
+      "code": "RSUD-MASTER-242",
+      "name": "Stabilizer",
+      "category": "Utilitas & Teknik",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 243,
+      "code": "RSUD-MASTER-243",
+      "name": "AC split",
+      "category": "Utilitas & Teknik",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 244,
+      "code": "RSUD-MASTER-244",
+      "name": "AC central/AHU",
+      "category": "Utilitas & Teknik",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 245,
+      "code": "RSUD-MASTER-245",
+      "name": "Pompa air",
+      "category": "Utilitas & Teknik",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 246,
+      "code": "RSUD-MASTER-246",
+      "name": "Tangki air",
+      "category": "Utilitas & Teknik",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 247,
+      "code": "RSUD-MASTER-247",
+      "name": "Water heater",
+      "category": "Utilitas & Teknik",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 248,
+      "code": "RSUD-MASTER-248",
+      "name": "Compressor",
+      "category": "Utilitas & Teknik",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 249,
+      "code": "RSUD-MASTER-249",
+      "name": "Vacuum pump",
+      "category": "Utilitas & Teknik",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 250,
+      "code": "RSUD-MASTER-250",
+      "name": "UPS besar",
+      "category": "Utilitas & Teknik",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 251,
+      "code": "RSUD-MASTER-251",
+      "name": "Fire alarm panel",
+      "category": "Utilitas & Teknik",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 252,
+      "code": "RSUD-MASTER-252",
+      "name": "Smoke detector",
+      "category": "Utilitas & Teknik",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 253,
+      "code": "RSUD-MASTER-253",
+      "name": "Heat detector",
+      "category": "Utilitas & Teknik",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 254,
+      "code": "RSUD-MASTER-254",
+      "name": "Hydrant",
+      "category": "Utilitas & Teknik",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 255,
+      "code": "RSUD-MASTER-255",
+      "name": "APAR",
+      "category": "Utilitas & Teknik",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 256,
+      "code": "RSUD-MASTER-256",
+      "name": "APAR",
+      "category": "K3 & Keselamatan",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 257,
+      "code": "RSUD-MASTER-257",
+      "name": "Kotak P3K",
+      "category": "K3 & Keselamatan",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 258,
+      "code": "RSUD-MASTER-258",
+      "name": "Emergency shower",
+      "category": "K3 & Keselamatan",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 259,
+      "code": "RSUD-MASTER-259",
+      "name": "Eye wash station",
+      "category": "K3 & Keselamatan",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 260,
+      "code": "RSUD-MASTER-260",
+      "name": "Safety helmet",
+      "category": "K3 & Keselamatan",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 261,
+      "code": "RSUD-MASTER-261",
+      "name": "Safety shoes",
+      "category": "K3 & Keselamatan",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 262,
+      "code": "RSUD-MASTER-262",
+      "name": "Safety vest",
+      "category": "K3 & Keselamatan",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 263,
+      "code": "RSUD-MASTER-263",
+      "name": "Safety goggles",
+      "category": "K3 & Keselamatan",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 264,
+      "code": "RSUD-MASTER-264",
+      "name": "Respirator",
+      "category": "K3 & Keselamatan",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 265,
+      "code": "RSUD-MASTER-265",
+      "name": "Rambu keselamatan",
+      "category": "K3 & Keselamatan",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 266,
+      "code": "RSUD-MASTER-266",
+      "name": "Kursi tunggu",
+      "category": "Fasilitas Umum",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 267,
+      "code": "RSUD-MASTER-267",
+      "name": "Sofa",
+      "category": "Fasilitas Umum",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 268,
+      "code": "RSUD-MASTER-268",
+      "name": "Meja tamu",
+      "category": "Fasilitas Umum",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 269,
+      "code": "RSUD-MASTER-269",
+      "name": "Televisi",
+      "category": "Fasilitas Umum",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 270,
+      "code": "RSUD-MASTER-270",
+      "name": "Jam dinding",
+      "category": "Fasilitas Umum",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 271,
+      "code": "RSUD-MASTER-271",
+      "name": "Dispenser air",
+      "category": "Fasilitas Umum",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 272,
+      "code": "RSUD-MASTER-272",
+      "name": "AC",
+      "category": "Fasilitas Umum",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 273,
+      "code": "RSUD-MASTER-273",
+      "name": "Kipas angin",
+      "category": "Fasilitas Umum",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 274,
+      "code": "RSUD-MASTER-274",
+      "name": "Loker",
+      "category": "Fasilitas Umum",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 275,
+      "code": "RSUD-MASTER-275",
+      "name": "Tirai/blinds",
+      "category": "Fasilitas Umum",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 276,
+      "code": "RSUD-MASTER-276",
+      "name": "Signage/papan nama",
+      "category": "Fasilitas Umum",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 277,
+      "code": "RSUD-MASTER-277",
+      "name": "Lampu ruangan",
+      "category": "Fasilitas Umum",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 278,
+      "code": "RSUD-MASTER-278",
+      "name": "Stop kontak",
+      "category": "Fasilitas Umum",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 279,
+      "code": "RSUD-MASTER-279",
+      "name": "Pintu",
+      "category": "Fasilitas Umum",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 280,
+      "code": "RSUD-MASTER-280",
+      "name": "Jendela",
+      "category": "Fasilitas Umum",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 281,
+      "code": "RSUD-MASTER-281",
+      "name": "Toilet fixture",
+      "category": "Fasilitas Umum",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 282,
+      "code": "RSUD-MASTER-282",
+      "name": "Ambulans",
+      "category": "Ambulans & Transportasi",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 283,
+      "code": "RSUD-MASTER-283",
+      "name": "Mobil operasional",
+      "category": "Ambulans & Transportasi",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 284,
+      "code": "RSUD-MASTER-284",
+      "name": "Motor operasional",
+      "category": "Ambulans & Transportasi",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 285,
+      "code": "RSUD-MASTER-285",
+      "name": "Kursi roda",
+      "category": "Ambulans & Transportasi",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 286,
+      "code": "RSUD-MASTER-286",
+      "name": "Tandu ambulans",
+      "category": "Ambulans & Transportasi",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 287,
+      "code": "RSUD-MASTER-287",
+      "name": "Stretcher",
+      "category": "Ambulans & Transportasi",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 288,
+      "code": "RSUD-MASTER-288",
+      "name": "Oxygen cylinder",
+      "category": "Ambulans & Transportasi",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 289,
+      "code": "RSUD-MASTER-289",
+      "name": "Suction portable",
+      "category": "Ambulans & Transportasi",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 290,
+      "code": "RSUD-MASTER-290",
+      "name": "Defibrillator portable",
+      "category": "Ambulans & Transportasi",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 291,
+      "code": "RSUD-MASTER-291",
+      "name": "Lemari arsip",
+      "category": "Dokumentasi & Arsip",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 292,
+      "code": "RSUD-MASTER-292",
+      "name": "Rak arsip",
+      "category": "Dokumentasi & Arsip",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 293,
+      "code": "RSUD-MASTER-293",
+      "name": "Filing cabinet",
+      "category": "Dokumentasi & Arsip",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 294,
+      "code": "RSUD-MASTER-294",
+      "name": "Scanner dokumen",
+      "category": "Dokumentasi & Arsip",
+      "subcategory": "Non Medis / Non Elektronik",
+      "main_category": "Non Medis",
+      "kind": "Non Elektronik",
+      "electronic_subcategory": null
+    },
+    {
+      "source_no": 295,
+      "code": "RSUD-MASTER-295",
+      "name": "Printer",
+      "category": "Dokumentasi & Arsip",
+      "subcategory": "Non Medis / Elektronik / Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Komputasi"
+    },
+    {
+      "source_no": 296,
+      "code": "RSUD-MASTER-296",
+      "name": "Mesin fotokopi",
+      "category": "Dokumentasi & Arsip",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    },
+    {
+      "source_no": 297,
+      "code": "RSUD-MASTER-297",
+      "name": "Mesin penghancur kertas",
+      "category": "Dokumentasi & Arsip",
+      "subcategory": "Non Medis / Elektronik / Non Komputasi",
+      "main_category": "Non Medis",
+      "kind": "Elektronik",
+      "electronic_subcategory": "Non Komputasi"
+    }
+  ]
+}

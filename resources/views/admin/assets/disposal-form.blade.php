@@ -1,0 +1,5 @@
+@extends('layouts.app')
+@section('title','Catat Pemusnahan')
+@section('content')
+<div class="topbar"><h1>Catat Pemusnahan Asset</h1><p>Asset tidak dihapus, statusnya menjadi dimusnahkan.</p></div><section class="account-management-card"><form method="POST" action="{{ route('assets.disposals.store') }}">@csrf<div class="inventory-form-grid"><div class="form-group"><label>Asset aktif</label><select name="asset_id" required><option value="">Pilih asset</option>@foreach($assets as $a)<option value="{{ $a->id }}">#{{ $a->id }} · {{ $a->barang?->nama_barang }}</option>@endforeach</select></div><div class="form-group"><label>Tanggal pemusnahan</label><input type="date" name="tanggal_pemusnahan" required value="{{ old('tanggal_pemusnahan',now()->format('Y-m-d')) }}"></div><div class="form-group inventory-form-wide"><label>Alasan</label><input name="alasan" maxlength="255" required></div><div class="form-group inventory-form-wide"><label>Keterangan</label><textarea name="keterangan"></textarea></div></div><button class="btn-submit">Simpan Catatan</button></form></section>
+@endsection

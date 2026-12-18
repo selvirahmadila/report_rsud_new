@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2850" height="1863" viewBox="0 0 2850 1863" role="img" aria-labelledby="title desc">
+<title id="title">Skema database Layanan Pelaporan</title><desc id="desc">Tabel database report_rsud beserta primary key, foreign key, dan kolom lainnya, dikelompokkan berdasarkan fungsi.</desc><rect width="100%" height="100%" fill="#f4f7fb"/><text x="40" y="48" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="700" fill="#16324f">Skema Database — Layanan Pelaporan</text><text x="40" y="73" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#52677e">Database: report_rsud · PK = primary key · FK → tabel.kolom = foreign key · migrations (internal Laravel) tidak ditampilkan</text>
+<rect x="40" y="92" width="670" height="1725" rx="14" fill="#e8eef6"/><text x="56" y="74" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#184a72">Master &amp; Akses <tspan font-size="14" font-weight="400">(12 tabel)</tspan></text>
+<rect x="52" y="92" width="646" height="157" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M61 134 H689" stroke="#e1e8f0"/><text x="66" y="120" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">barang</text>
+<text x="66" y="155" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="66" y="174" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: barang_kategori_detail_id → barang_kategori_detail.id ·</text>
+<text x="66" y="193" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: barang_kategori_id → barang_kategori.id</text>
+<text x="66" y="212" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: nama_barang · spesifikasi · created_at · updated_at · satuan ·</text>
+<text x="66" y="231" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: keterangan</text>
+<rect x="52" y="263" width="646" height="119" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M61 305 H689" stroke="#e1e8f0"/><text x="66" y="291" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">barang_kategori</text>
+<text x="66" y="326" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="66" y="345" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: —</text>
+<text x="66" y="364" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: nama_kategori · deskripsi · created_at · updated_at</text>
+<rect x="52" y="396" width="646" height="119" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M61 438 H689" stroke="#e1e8f0"/><text x="66" y="424" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">barang_kategori_detail</text>
+<text x="66" y="459" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="66" y="478" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: barang_kategori_id → barang_kategori.id</text>
+<text x="66" y="497" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: nama_subkategori · created_at · updated_at</text>
+<rect x="52" y="529" width="646" height="138" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M61 571 H689" stroke="#e1e8f0"/><text x="66" y="557" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">menus</text>
+<text x="66" y="592" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="66" y="611" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: —</text>
+<text x="66" y="630" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: menu_key · group_name · label · description · route_name · sort_order</text>
+<text x="66" y="649" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: · created_at · updated_at</text>
+<rect x="52" y="681" width="646" height="119" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M61 723 H689" stroke="#e1e8f0"/><text x="66" y="709" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">menu_permissions</text>
+<text x="66" y="744" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: menu_id + permission_id</text>
+<text x="66" y="763" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: permission_id → permissions.id · menu_id → menus.id</text>
+<text x="66" y="782" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: —</text>
+<rect x="52" y="814" width="646" height="119" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M61 856 H689" stroke="#e1e8f0"/><text x="66" y="842" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">pegawai</text>
+<text x="66" y="877" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="66" y="896" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: —</text>
+<text x="66" y="915" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: nip · nama</text>
+<rect x="52" y="947" width="646" height="138" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M61 989 H689" stroke="#e1e8f0"/><text x="66" y="975" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">permissions</text>
+<text x="66" y="1010" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="66" y="1029" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: —</text>
+<text x="66" y="1048" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: permission_key · group_name · label · description · created_at ·</text>
+<text x="66" y="1067" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: updated_at</text>
+<rect x="52" y="1099" width="646" height="119" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M61 1141 H689" stroke="#e1e8f0"/><text x="66" y="1127" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">ruangan</text>
+<text x="66" y="1162" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="66" y="1181" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: —</text>
+<text x="66" y="1200" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: nama_ruangan</text>
+<rect x="52" y="1232" width="646" height="119" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M61 1274 H689" stroke="#e1e8f0"/><text x="66" y="1260" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">ruangan_unit_routes</text>
+<text x="66" y="1295" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="66" y="1314" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: unit_id → units.id · ruangan_id → ruangan.id</text>
+<text x="66" y="1333" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: created_at · updated_at</text>
+<rect x="52" y="1365" width="646" height="119" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M61 1407 H689" stroke="#e1e8f0"/><text x="66" y="1393" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">units</text>
+<text x="66" y="1428" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="66" y="1447" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: —</text>
+<text x="66" y="1466" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: nama_unit · kode_unit · aktif · created_at · updated_at</text>
+<rect x="52" y="1498" width="646" height="157" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M61 1540 H689" stroke="#e1e8f0"/><text x="66" y="1526" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">users</text>
+<text x="66" y="1561" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="66" y="1580" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: unit_id → units.id · ruangan_id → ruangan.id · pegawai_id →</text>
+<text x="66" y="1599" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: pegawai.id</text>
+<text x="66" y="1618" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: username · password · name · role · created_at · can_handle_reports ·</text>
+<text x="66" y="1637" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: is_super_user · is_active</text>
+<rect x="52" y="1669" width="646" height="138" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M61 1711 H689" stroke="#e1e8f0"/><text x="66" y="1697" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">user_menu_permissions</text>
+<text x="66" y="1732" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: user_id + permission_id + menu_id</text>
+<text x="66" y="1751" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: permission_id → menu_permissions.permission_id · menu_id →</text>
+<text x="66" y="1770" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: menu_permissions.menu_id · user_id → users.id</text>
+<text x="66" y="1789" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: created_at · updated_at</text>
+<rect x="740" y="92" width="670" height="1155" rx="14" fill="#e8eef6"/><text x="756" y="74" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#184a72">Asset, Mutasi &amp; Pemusnahan <tspan font-size="14" font-weight="400">(8 tabel)</tspan></text>
+<rect x="752" y="92" width="646" height="138" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M761 134 H1389" stroke="#e1e8f0"/><text x="766" y="120" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">asset</text>
+<text x="766" y="155" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="766" y="174" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: ruangan_id → ruangan.id · penanggung_jawab_id → users.id ·</text>
+<text x="766" y="193" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: legacy_barang_id → barang.id · barang_id → barang.id</text>
+<text x="766" y="212" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: kondisi · status · created_at · updated_at</text>
+<rect x="752" y="244" width="646" height="138" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M761 286 H1389" stroke="#e1e8f0"/><text x="766" y="272" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">asset_detail</text>
+<text x="766" y="307" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: asset_id</text>
+<text x="766" y="326" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: asset_id → asset.id</text>
+<text x="766" y="345" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: merek · model · nomor_seri · tanggal_perolehan · harga_perolehan ·</text>
+<text x="766" y="364" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: sumber_dana · catatan · created_at · updated_at</text>
+<rect x="752" y="396" width="646" height="138" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M761 438 H1389" stroke="#e1e8f0"/><text x="766" y="424" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">asset_mutasi</text>
+<text x="766" y="459" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="766" y="478" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: diajukan_oleh_id → users.id · disetujui_oleh_id → users.id</text>
+<text x="766" y="497" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: keterangan · created_at · updated_at · status · tanggal_pengajuan ·</text>
+<text x="766" y="516" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: tanggal_persetujuan · tanggal_selesai</text>
+<rect x="752" y="548" width="646" height="138" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M761 590 H1389" stroke="#e1e8f0"/><text x="766" y="576" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">asset_mutasi_detail</text>
+<text x="766" y="611" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="766" y="630" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: asset_mutasi_id → asset_mutasi.id · dari_ruangan_id → ruangan.id ·</text>
+<text x="766" y="649" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: asset_id → asset.id · ke_ruangan_id → ruangan.id</text>
+<text x="766" y="668" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: created_at · updated_at</text>
+<rect x="752" y="700" width="646" height="119" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M761 742 H1389" stroke="#e1e8f0"/><text x="766" y="728" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">asset_mutasi_riwayat</text>
+<text x="766" y="763" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="766" y="782" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: user_id → users.id · asset_mutasi_id → asset_mutasi.id</text>
+<text x="766" y="801" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: status · catatan · created_at</text>
+<rect x="752" y="833" width="646" height="138" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M761 875 H1389" stroke="#e1e8f0"/><text x="766" y="861" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">asset_pemusnahan</text>
+<text x="766" y="896" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="766" y="915" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: diajukan_oleh_id → users.id · disetujui_oleh_id → users.id</text>
+<text x="766" y="934" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: alasan · keterangan · created_at · updated_at · status ·</text>
+<text x="766" y="953" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: tanggal_pengajuan · tanggal_persetujuan · tanggal_selesai</text>
+<rect x="752" y="985" width="646" height="119" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M761 1027 H1389" stroke="#e1e8f0"/><text x="766" y="1013" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">asset_pemusnahan_detail</text>
+<text x="766" y="1048" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="766" y="1067" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: asset_pemusnahan_id → asset_pemusnahan.id · asset_id → asset.id</text>
+<text x="766" y="1086" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: created_at · updated_at</text>
+<rect x="752" y="1118" width="646" height="119" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M761 1160 H1389" stroke="#e1e8f0"/><text x="766" y="1146" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">asset_pemusnahan_riwayat</text>
+<text x="766" y="1181" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="766" y="1200" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: user_id → users.id · asset_pemusnahan_id → asset_pemusnahan.id</text>
+<text x="766" y="1219" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: status · catatan · created_at</text>
+<rect x="1440" y="92" width="670" height="1269" rx="14" fill="#e8eef6"/><text x="1456" y="74" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#184a72">Order &amp; Perbaikan <tspan font-size="14" font-weight="400">(8 tabel)</tspan></text>
+<rect x="1452" y="92" width="646" height="138" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M1461 134 H2089" stroke="#e1e8f0"/><text x="1466" y="120" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">barang_order_perbaikan</text>
+<text x="1466" y="155" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="1466" y="174" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: —</text>
+<text x="1466" y="193" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: pelapor_id · ditangani_oleh_id · status · tanggal_pengajuan ·</text>
+<text x="1466" y="212" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: tanggal_selesai · created_at · updated_at · tujuan_pelaporan · judul</text>
+<rect x="1452" y="244" width="646" height="176" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M1461 286 H2089" stroke="#e1e8f0"/><text x="1466" y="272" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">barang_order_perbaikan_detail</text>
+<text x="1466" y="307" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="1466" y="326" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: ruangan_pelapor_id → ruangan.id · barang_order_perbaikan_id →</text>
+<text x="1466" y="345" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: barang_order_perbaikan.id · barang_id → barang.id · asset_id →</text>
+<text x="1466" y="364" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: asset.id</text>
+<text x="1466" y="383" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: deskripsi_kerusakan · created_at · updated_at ·</text>
+<text x="1466" y="402" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: kondisi_asset_sebelum_order</text>
+<rect x="1452" y="434" width="646" height="138" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M1461 476 H2089" stroke="#e1e8f0"/><text x="1466" y="462" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">barang_order_perbaikan_foto</text>
+<text x="1466" y="497" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="1466" y="516" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: uploaded_by_id → users.id · barang_order_perbaikan_id →</text>
+<text x="1466" y="535" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: barang_order_perbaikan.id</text>
+<text x="1466" y="554" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: path · original_name · mime_type · file_size · created_at · updated_at</text>
+<rect x="1452" y="586" width="646" height="138" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M1461 628 H2089" stroke="#e1e8f0"/><text x="1466" y="614" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">barang_order_perbaikan_riwayat</text>
+<text x="1466" y="649" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="1466" y="668" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: barang_order_perbaikan_id → barang_order_perbaikan.id · changed_by_id →</text>
+<text x="1466" y="687" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: users.id</text>
+<text x="1466" y="706" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: status · keterangan · created_at</text>
+<rect x="1452" y="738" width="646" height="138" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M1461 780 H2089" stroke="#e1e8f0"/><text x="1466" y="766" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">barang_perbaikan</text>
+<text x="1466" y="801" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="1466" y="820" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: teknisi_user_id → users.id · barang_order_perbaikan_id →</text>
+<text x="1466" y="839" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: barang_order_perbaikan.id · ditugaskan_oleh_id → users.id</text>
+<text x="1466" y="858" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: status · tanggal_mulai · tanggal_selesai · created_at · updated_at</text>
+<rect x="1452" y="890" width="646" height="138" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M1461 932 H2089" stroke="#e1e8f0"/><text x="1466" y="918" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">barang_perbaikan_detail</text>
+<text x="1466" y="953" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="1466" y="972" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: barang_perbaikan_id → barang_perbaikan.id</text>
+<text x="1466" y="991" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: tindakan_perbaikan · tanggal_perbaikan · biaya · hasil_perbaikan ·</text>
+<text x="1466" y="1010" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: keterangan · created_at · updated_at</text>
+<rect x="1452" y="1042" width="646" height="176" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M1461 1084 H2089" stroke="#e1e8f0"/><text x="1466" y="1070" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">barang_perbaikan_histori_lama</text>
+<text x="1466" y="1105" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="1466" y="1124" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: —</text>
+<text x="1466" y="1143" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: barang_id · report_id · dicatat_oleh_id · penanggung_jawab_id ·</text>
+<text x="1466" y="1162" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: deskripsi_kerusakan · status · tanggal_lapor · tanggal_perbaikan ·</text>
+<text x="1466" y="1181" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: biaya_perbaikan · sumber_dana · penyedia_jasa · catatan · created_at ·</text>
+<text x="1466" y="1200" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: updated_at</text>
+<rect x="1452" y="1232" width="646" height="119" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M1461 1274 H2089" stroke="#e1e8f0"/><text x="1466" y="1260" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">barang_perbaikan_riwayat</text>
+<text x="1466" y="1295" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="1466" y="1314" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: user_id → users.id · barang_perbaikan_id → barang_perbaikan.id</text>
+<text x="1466" y="1333" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: status · catatan · created_at</text>
+<rect x="2140" y="92" width="670" height="870" rx="14" fill="#e8eef6"/><text x="2156" y="74" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#184a72">Pelaporan &amp; Arsip <tspan font-size="14" font-weight="400">(6 tabel)</tspan></text>
+<rect x="2152" y="92" width="646" height="138" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M2161 134 H2789" stroke="#e1e8f0"/><text x="2166" y="120" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">arsip_barang_asset_lama</text>
+<text x="2166" y="155" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: barang_id</text>
+<text x="2166" y="174" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: barang_id → barang.id</text>
+<text x="2166" y="193" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: merek · model · nomor_seri · ruangan_id · penanggung_jawab_id · kondisi</text>
+<text x="2166" y="212" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: · tanggal_perolehan · harga_perolehan · sumber_dana · catatan</text>
+<rect x="2152" y="244" width="646" height="119" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M2161 286 H2789" stroke="#e1e8f0"/><text x="2166" y="272" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">arsip_peran_pengguna</text>
+<text x="2166" y="307" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: user_id</text>
+<text x="2166" y="326" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: user_id → users.id</text>
+<text x="2166" y="345" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: role</text>
+<rect x="2152" y="377" width="646" height="157" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M2161 419 H2789" stroke="#e1e8f0"/><text x="2166" y="405" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">reports</text>
+<text x="2166" y="440" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="2166" y="459" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: user_id → users.id · unit_tujuan_id → units.id · ruangan_id →</text>
+<text x="2166" y="478" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: ruangan.id · penindak_id → users.id · barang_id → barang.id</text>
+<text x="2166" y="497" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: jenis_laporan · judul · ruangan · deskripsi · foto · status ·</text>
+<text x="2166" y="516" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: created_at · updated_at</text>
+<rect x="2152" y="548" width="646" height="138" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M2161 590 H2789" stroke="#e1e8f0"/><text x="2166" y="576" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">report_actions</text>
+<text x="2166" y="611" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="2166" y="630" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: user_id → users.id · report_id → reports.id</text>
+<text x="2166" y="649" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: aksi · status · catatan · foto · biaya_perbaikan · sumber_dana ·</text>
+<text x="2166" y="668" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: created_at</text>
+<rect x="2152" y="700" width="646" height="119" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M2161 742 H2789" stroke="#e1e8f0"/><text x="2166" y="728" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">report_status_histories</text>
+<text x="2166" y="763" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="2166" y="782" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: changed_by_id → users.id · report_id → reports.id</text>
+<text x="2166" y="801" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: status · created_at</text>
+<rect x="2152" y="833" width="646" height="119" rx="9" fill="#fff" stroke="#cbd7e4"/><path d="M2161 875 H2789" stroke="#e1e8f0"/><text x="2166" y="861" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#153752">report_type_unit_routes</text>
+<text x="2166" y="896" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#1d6b50">PK: id</text>
+<text x="2166" y="915" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#265f9e">FK: unit_id → units.id</text>
+<text x="2166" y="934" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#42566b">Kolom: jenis_laporan · created_at · updated_at</text>
+</svg>

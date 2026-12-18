@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #333;
+}
+
+.report-container {
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.report-card {
+    max-width: 850px;
+    margin: 0 auto;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.report-header {
+    margin-bottom: 30px;
+}
+
+.report-header h1 {
+    color: #1769aa;
+    margin-bottom: 8px;
+}
+
+.report-header p {
+    color: #777;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group label span {
+    font-weight: normal;
+    color: #888;
+    font-size: 13px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d5dbe3;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #1769aa;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.location-section {
+    margin-bottom: 22px;
+}
+
+.location-section h2 {
+    font-size: 18px;
+    margin-bottom: 18px;
+    color: #333;
+}
+
+.location-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.location-grid .form-group {
+    margin-bottom: 0;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.btn-cancel,
+.btn-submit {
+    padding: 12px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-cancel {
+    background: #e5e7eb;
+    color: #333;
+}
+
+.btn-submit {
+    border: none;
+    background: #1769aa;
+    color: white;
+}
+
+.btn-cancel:hover {
+    background: #d1d5db;
+}
+
+.btn-submit:hover {
+    background: #12578e;
+}
+
+@media (max-width: 700px) {
+    .report-card {
+        padding: 25px 20px;
+    }
+
+    .location-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .btn-cancel,
+    .btn-submit {
+        width: 100%;
+        text-align: center;
+    }
+}

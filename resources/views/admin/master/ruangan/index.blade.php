@@ -1,0 +1,7 @@
+@extends('layouts.app')
+@section('title','Master Ruangan')
+@section('content')
+<div class="topbar"><h1>Master Ruangan</h1><p>Lokasi ruangan menjadi referensi unit asset. Baris lama dengan nama sama dipertahankan.</p></div>
+<section class="account-management-card"><form method="POST" action="{{ route('master.ruangan.store') }}" class="account-filter">@csrf<input name="nama_ruangan" maxlength="150" placeholder="Nama ruangan baru" required><button class="btn-submit">Tambah Ruangan</button></form>
+<div class="table-wrapper"><table class="account-table"><thead><tr><th>Nama Ruangan</th><th>Akun</th><th>Asset</th><th>Ubah nama</th><th>Aksi</th></tr></thead><tbody>@forelse($rooms as $room)<tr><td>{{ $room->nama_ruangan }}</td><td>{{ $room->users_count }}</td><td>{{ $room->assets_count }}</td><td><form method="POST" action="{{ route('master.ruangan.update',$room->id) }}" class="account-filter">@csrf @method('PUT')<input name="nama_ruangan" value="{{ $room->nama_ruangan }}" required><button class="btn-search">Simpan</button></form></td><td><form method="POST" action="{{ route('master.ruangan.destroy',$room->id) }}" onsubmit="return confirm('Hapus baris ruangan ini?')">@csrf @method('DELETE')<button class="link-button">Hapus</button></form></td></tr>@empty<tr><td colspan="5">Belum ada ruangan.</td></tr>@endforelse</tbody></table></div>@include('partials.pagination',['paginator'=>$rooms])</section>
+@endsection

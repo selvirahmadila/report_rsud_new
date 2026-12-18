@@ -1,0 +1,219 @@
+/* MOBILE HEADER */
+.mobile-header {
+    display: none;
+}
+
+.menu-toggle {
+    border: none;
+    background: transparent;
+    color: #1769aa;
+    font-size: 28px;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.mobile-title {
+    display: flex;
+    flex-direction: column;
+}
+
+.mobile-title strong {
+    font-size: 18px;
+    color: #1769aa;
+}
+
+.mobile-title span {
+    font-size: 11px;
+    color: #777;
+}
+
+/* SIDEBAR OVERLAY */
+.sidebar-overlay {
+    display: none;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .layout {
+        display: block;
+    }
+
+    .mobile-header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+
+        display: flex;
+        align-items: center;
+        gap: 12px;
+
+        height: 60px;
+        padding: 0 18px;
+
+        background: white;
+        border-bottom: 1px solid #e5e7eb;
+    }
+
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: -270px;
+
+        width: 250px;
+        height: 100vh;
+
+        z-index: 1100;
+
+        transition: left 0.25s ease;
+
+        overflow-y: auto;
+    }
+
+    .sidebar.show {
+        left: 0;
+    }
+
+    .sidebar-overlay {
+        position: fixed;
+        inset: 0;
+
+        z-index: 1050;
+
+        background: rgba(0, 0, 0, 0.35);
+    }
+
+    .sidebar-overlay.show {
+        display: block;
+    }
+
+    .content {
+        width: 100%;
+        padding: 25px 18px;
+    }
+
+    .topbar h1 {
+        font-size: 24px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-card {
+        padding: 20px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
+
+/* SMALL PHONE */
+@media (max-width: 480px) {
+
+    .content {
+        padding: 20px 15px;
+    }
+
+    .topbar h1 {
+        font-size: 22px;
+    }
+
+    .topbar p {
+        font-size: 14px;
+    }
+
+    .welcome-card h2 {
+        font-size: 19px;
+    }
+
+    .card .number {
+        font-size: 26px;
+    }
+}
+
+/* ========================================
+   FORM ACTIONS
+======================================== */
+
+.form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.form-actions .btn-secondary,
+.form-actions .btn-submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    height: 44px;
+    padding: 0 20px;
+    margin: 0;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.form-actions .btn-secondary {
+    border: none;
+    background: transparent;
+    color: #6a1b9a;
+    cursor: pointer;
+}
+
+.form-actions .btn-submit {
+    border: none;
+    cursor: pointer;
+}
+
+/* ========================================
+   OPERATOR FORM BUTTON ALIGNMENT
+======================================== */
+
+.form-actions {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 12px !important;
+    margin-top: 25px !important;
+}
+
+.form-actions > .btn-secondary {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    height: 44px !important;
+    min-height: 44px !important;
+
+    padding: 0 20px !important;
+    margin: 0 !important;
+
+    line-height: 1 !important;
+    box-sizing: border-box !important;
+
+    text-decoration: none !important;
+}
+
+.form-actions > .btn-submit {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    height: 44px !important;
+    min-height: 44px !important;
+
+    padding: 0 20px !important;
+    margin: 0 !important;
+
+    line-height: 1 !important;
+    box-sizing: border-box !important;
+}
